@@ -1,0 +1,134 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #ffd6e7, #d6f0ff, #fff0c9, #e6d6ff);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    position: relative;
+}
+
+
+.bubble {
+    position: absolute;
+    border-radius: 50%;
+    opacity: 0.6;
+    animation: float 15s infinite linear;
+}
+
+
+@keyframes float {
+    0% { transform: translateY(100vh) translateX(0) rotate(0deg);}
+    100% { transform: translateY(-150vh) translateX(50px) rotate(360deg);}
+}
+
+form {
+    position: relative;
+    background: rgba(255, 255, 255, 0.85);
+    padding: 40px;
+    width: 450px;
+    border-radius: 25px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+    border: 3px solid transparent;
+    background-clip: padding-box;
+    z-index: 10;
+    animation: appear 1s ease;
+}
+
+
+@keyframes appear {
+    from { transform: translateY(-40px); opacity: 0; }
+    to { transform: translateY(0); opacity: 1; }
+}
+
+
+h1 {
+    text-align: center;
+    color: #9a7bdc;
+    margin-bottom: 5px;
+}
+h2 {
+    text-align: center;
+    color: #666;
+    margin-bottom: 20px;
+}
+
+p {
+    margin: 14px 0;
+    color: #555;
+    font-weight: 600;
+}
+
+
+input, select {
+    width: 100%;
+    padding: 12px;
+    margin-top: 6px;
+    border-radius: 15px;
+    border: 2px solid #f1f1f1;
+    background: #fafafa;
+    transition: 0.3s;
+}
+
+
+input:focus, select:focus {
+    border-color: #c3b1e1;
+    background: white;
+    box-shadow: 0 0 12px rgba(195,177,225,0.6);
+    transform: scale(1.02);
+    outline: none;
+}
+
+
+input[type="radio"] {
+    width: auto;
+    margin-left: 10px;
+}
+
+
+input[type="submit"], input[type="reset"] {
+    width: 48%;
+    padding: 12px;
+    border: none;
+    border-radius: 20px;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+
+input[type="submit"] {
+    background: linear-gradient(45deg, #a0e7e5, #b4f8c8);
+    color: #333;
+}
+
+input[type="submit"]:hover {
+    transform: scale(1.07);
+}
+
+
+input[type="reset"] {
+    background: linear-gradient(45deg, #ffdac1, #ff9aa2);
+    color: #333;
+}
+
+input[type="reset"]:hover {
+    transform: scale(1.07);
+}
+
+
+.flower {
+    position: absolute;
+    width: 40px;
+    height: 40px;
+    background: radial-gradient(circle at 50% 50%, #ffd6e7 0%, #ff9aa2 80%);
+    border-radius: 50%;
+    animation: rotateFlower 20s linear infinite;
+}
+
+
+@keyframes rotateFlower {
+    0% { transform: rotate(0deg) translateY(0);}
+    100% { transform: rotate(360deg) translateY(-800px);}
+}

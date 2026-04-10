@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario 1</title>
+    <link rel="stylesheet" href="../css/estilos.css">
+</head>
+<body>
+<div class="bubble" style="width:20px; height:20px; left:10%; animation-duration:12s;"></div>
+    <div class="bubble" style="width:30px; height:30px; left:50%; animation-duration:15s;"></div>
+    <div class="bubble" style="width:25px; height:25px; left:80%; animation-duration:18s;"></div>
+    <div class="bubble" style="width:15px; height:15px; left:30%; animation-duration:14s;"></div>
+    <div class="bubble" style="width:18px; height:18px; left:70%; animation-duration:16s;"></div>
+
+    
+    <div class="flower" style="left:20%; top:90%;"></div>
+    <div class="flower" style="left:70%; top:100%;"></div>
+    <div class="flower" style="left:50%; top:95%;"></div>
+    <div class="flower" style="left:35%; top:92%;"></div>
+    <div class="flower" style="left:80%; top:97%;"></div>
+
+  
+    <form>
+        <h1>Formulario1</h1>
+        <h2>Datos personales</h2>
+
+
+
+<p>
+Nombre:
+<input type="text" placeholder="Ingrese su nombre" name="Nombre" size="40">
+</p>
+
+<p>
+Apellidos:
+<input type="text" placeholder="Ingrese sus apellidos" name="Apellidos" size="40">
+</p>
+
+<p>
+Año de nacimiento:
+<input type="number" placeholder="Ingrese su año de nacimiento" name="nacido" min="1990">
+</p>
+
+<p>
+Sexo:
+<input type="radio" name="sexo" value="h"> Hombre
+<input type="radio" name="sexo" value="m"> Mujer
+</p>
+
+<p>
+Elige el barrio donde vives
+<select name="barrio">
+
+<option value="B1">Aranjuez</option>
+<option value="B2">Manrique</option>
+<option value="B3">Santo Domingo</option>
+<option value="B4">Rosario</option>
+<option value="B5">Moravia</option>
+<option value="B6">Santa Cruz</option>
+<option value="B7">Laureles</option>
+<option value="B8">Moscú 2</option>
+<option value="B9">Belén</option>
+<option value="B10">Robledo</option>
+
+</select>
+</p>
+
+<p>
+Edad:
+<input type="number" placeholder="Ingresa tu edad" name="edad">
+</p>
+
+<p>
+<input type="submit" value="Enviar">
+<input type="reset" value="Salir">
+</p>
+
+</form>
+
+</body>
+</html>
